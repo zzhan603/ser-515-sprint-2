@@ -1,0 +1,7 @@
+import com.groupesan.project.java.scrumsimulator.mainpackage.state.SessionState;
+import com.groupesan.project.java.scrumsimulator.mainpackage.core.Role;
+
+if (!SessionState.hasRole(Role.SCRUM_MASTER)) {
+    startButton.setEnabled(false);
+    nextStepButton.setEnabled(false);
+}
